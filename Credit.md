@@ -22,8 +22,8 @@ The URL that must be used to integrate the payment gateway into your website is 
 |userId|Yes|The ID of the user who is making the payment.|
 |currency|Yes|The currency in which the payment will be made in format ISO(for example, CLP).|
 |language|Yes|The language of the payment form (for example, en_ES).|
-|name|string|Yes|User name on the client platform.|
-|last_name|string|Yes|User lastname on the client platform.|
+|name|Yes|User name on the client platform.|
+|last_name|Yes|User lastname on the client platform.|
 
 ### Example URL
 Here is an example of the full URL with the required parameters:
