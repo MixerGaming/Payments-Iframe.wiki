@@ -14,10 +14,11 @@ This request is sent from the Payments API, once the user has completed the paym
 |Accept|string|Yes|application/json|Content type header. The default value should not be modified.|
 
 ### Parameters
-|Name|Type|Description|
-|:--- |:---: |:--- |
-|success|boolean|Indicates whether the transaction was successful or not.|
-|transaction|array|Transaction information.|
+|Name|Type|Description|Value
+|:--- |:---: |:--- |:--- |
+|success|boolean|Indicates whether the transaction was successful or not.| true/false |
+|status|string|Indicates the current status of the transaction.| "pending" / "approved" / "rejected" |
+|transaction|array|Transaction information.| Array |
 
 ### Transaction data specification
 |Name|Type|Description|
@@ -34,6 +35,7 @@ This request is sent from the Payments API, once the user has completed the paym
 ```
 {
     "success": true,
+    "status": "approved",
     "transaction": {
       "id": 884,
       "user_id": 10,
