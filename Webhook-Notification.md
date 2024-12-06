@@ -17,7 +17,7 @@ This request is sent from the Payments API, once the user has completed the paym
 |Name|Type|Description|Value
 |:--- |:---: |:--- |:--- |
 |success|boolean|Indicates whether the transaction was successful or not.| true/false |
-|status|string|Indicates the current status of the transaction.| "pending" / "approved" / "rejected" |
+|status|string|Indicates the current status of the transaction.| "pending" / "processing" / "approved" / "rejected" |
 |transaction|array|Transaction information.| Array |
 
 ### Transaction data specification
