@@ -25,7 +25,7 @@ The URL that must be used to integrate the payment gateway into your website is 
 |name|Yes|User name on the client platform.|
 |last_name|Yes|User lastname on the client platform.|
 |dni|Yes|User identification on the client platform.|
-|country|No|User country iso on the client platform(Alpha-2 code).|
+|country|Yes|User country iso on the client platform(Alpha-2 code).|
 
 ### Example URL
 Here is an example of the full URL with the required parameters:
