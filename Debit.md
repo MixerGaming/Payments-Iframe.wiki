@@ -30,6 +30,7 @@ The URL that must be used to integrate the payment gateway into your website is 
 |language|Yes|The language of the payment form (for example, en_ES).|
 |name|Yes|User name on the client platform.|
 |last_name|Yes|User lastname on the client platform.|
+|dni|Yes|User identification on the client platform.|
 
 ### Example URL
 Here is an example of the full URL with the required parameters:
