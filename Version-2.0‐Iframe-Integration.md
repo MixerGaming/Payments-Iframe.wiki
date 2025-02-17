@@ -14,6 +14,8 @@ This guide provides the necessary instructions to integrate the payment iframe i
 
 To integrate the iframe, it is necessary to encrypt a series of mandatory data, and format it as a json object:
 
+For payin:
+
 Name | Mandatory | Description
 -- | -- | --
 userId | Yes | The ID of the user who is making the payment.
@@ -21,7 +23,20 @@ currency | Yes | The currency in which the payment will be made in ISO format (f
 language | Yes | The language of the payment form (for example, en_ES).
 name | Yes | User name on the client platform.
 last_name | Yes | User lastname on the client platform.
-ID | Yes | User identification on the client platform.
+dni | Yes | User identification on the client platform.
+country | Yes | User country iso on the client platform (Alpha-2 code).
+currency_exchange | No | Currency used to make the conversion if necessary.
+
+For payout:
+
+Name | Mandatory | Description
+-- | -- | --
+userId | Yes | The ID of the user who is making the payment.
+currency | Yes | The currency in which the payment will be made in ISO format (for example, CLP).
+language | Yes | The language of the payment form (for example, en_ES).
+name | Yes | User name on the client platform.
+last_name | Yes | User lastname on the client platform.
+dni | Yes | User identification on the client platform.
 country | Yes | User country iso on the client platform (Alpha-2 code).
 currency_exchange | No | Currency used to make the conversion if necessary.
 
@@ -106,8 +121,11 @@ The result should be the concatenated data in hexadecimal, where the first value
 The iframe URL is set as follows:
 
 #### 🌐 Domain
-
+Credit:
 https://domain.com/iframe/payin
+
+Debit:
+https://domain.com/iframe/payout
 
 ### 🔗 Query Params
 | Parameter | Description |
