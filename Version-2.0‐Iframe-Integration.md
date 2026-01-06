@@ -26,6 +26,9 @@ last_name | Yes | User lastname on the client platform.
 dni | Yes | User identification on the client platform.
 country | Yes | User country iso on the client platform (Alpha-2 code).
 currency_exchange | No | Currency used to make the conversion if necessary.
+daily_limit | No | Daily limit amount.
+weekly_limit | No | Weekly limit amount.
+monthly_limit | No | Monthly limit amount.
 
 For payout:
 
@@ -39,6 +42,9 @@ last_name | Yes | User lastname on the client platform.
 dni | Yes | User identification on the client platform.
 country | Yes | User country iso on the client platform (Alpha-2 code).
 currency_exchange | No | Currency used to make the conversion if necessary.
+daily_limit | No | Daily limit amount.
+weekly_limit | No | Weekly limit amount.
+monthly_limit | No | Monthly limit amount.
 
 Example:
 
